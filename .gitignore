@@ -25,19 +25,9 @@ tools/__pycache__/
 # Developer encryption secret (never ship / commit)
 tools/secrets/
 
-# Large model packs (encrypted .otm files exceed GitHub 100MB limit)
+# Plaintext models / release artifacts (encrypted pack is tracked via Git LFS)
 /model_pack/
-/model_pack_enc/
 /release/
 *.zip
 
-# Nested git (standalone repo root)
-# (keep this project's own .git)
-
-# Vendored native trees — clone via ./tools/fetch_native_deps.sh (not in git).
-# Prebuilt .so files under app/src/main/jniLibs/ are committed instead.
-app/src/main/cpp/third_party/sentencepiece/
-app/src/main/cpp/third_party/whisper.cpp/
-app/src/main/cpp/third_party/sherpa-onnx/
-app/src/main/cpp/third_party/tesseract/
-app/src/main/cpp/third_party/leptonica/
+# Vendored third_party trees are tracked; re-clone with fetch_native_deps.sh if missing.

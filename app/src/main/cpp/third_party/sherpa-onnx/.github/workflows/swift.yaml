@@ -1,0 +1,52 @@
+name: swift
+
+on:
+  push:
+    branches:
+      - master
+      - swift
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+*'
+    paths:
+      - 'build-macos.sh'
+      - '.github/workflows/swift.yaml'
+      - '.github/workflows/swift-platform.yaml'
+      - 'cmake/**'
+      - 'swift-api-examples/**'
+      - 'sherpa-onnx/csrc/*.h'
+      - 'sherpa-onnx/csrc/*.cc'
+      - 'sherpa-onnx/c-api/c-api.h'
+      - 'sherpa-onnx/c-api/c-api.cc'
+      - '.github/scripts/swift/**'
+
+  pull_request:
+    branches:
+      - master
+    paths:
+      - 'build-macos.sh'
+      - '.github/workflows/swift.yaml'
+      - '.github/workflows/swift-platform.yaml'
+      - 'cmake/**'
+      - 'swift-api-examples/**'
+      - 'sherpa-onnx/csrc/*.h'
+      - 'sherpa-onnx/csrc/*.cc'
+      - 'sherpa-onnx/c-api/c-api.h'
+      - 'sherpa-onnx/c-api/c-api.cc'
+      - '.github/scripts/swift/**'
+
+  workflow_dispatch:
+
+concurrency:
+  group: swift-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  platform:
+    name: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel]
+    uses: ./.github/workflows/swift-platform.yaml
+    with:
+      os: ${{ matrix.os }}
