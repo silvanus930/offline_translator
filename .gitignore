@@ -18,6 +18,9 @@
 # Build / download scratch
 tools/_downloads/
 tools/.venv/
+tools/__pycache__/
+**/__pycache__/
+*.pyc
 
 # Developer encryption secret (never ship / commit)
 tools/secrets/
