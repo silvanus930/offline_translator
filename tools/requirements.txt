@@ -1,0 +1,6 @@
+optimum-onnx[onnxruntime]>=0.0.0
+onnxruntime
+sentencepiece
+sacremoses
+transformers
+torch

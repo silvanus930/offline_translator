@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline EJ Translator</string>
+    <string name="tab_text">Text</string>
+    <string name="tab_voice">Voice</string>
+    <string name="tab_camera">Camera</string>
+    <string name="tab_history">History</string>
+    <string name="hint_input">Enter text to translate</string>
+    <string name="action_translate">Translate</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_swap">Swap</string>
+    <string name="action_speak">Speak</string>
+    <string name="action_record">Record</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_capture">Capture</string>
+    <string name="action_use_ocr">Use OCR text</string>
+    <string name="label_source">Source</string>
+    <string name="label_target">Target</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ja">Japanese</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_loading_models">Loading models…</string>
+    <string name="status_translating">Translating…</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_transcribing">Transcribing…</string>
+    <string name="status_ocr">Recognizing text…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="permission_mic">Microphone permission is required for voice translation.</string>
+    <string name="permission_camera">Camera permission is required for OCR translation.</string>
+    <string name="copied">Copied</string>
+    <string name="history_empty">No history yet</string>
+    <string name="clear_history">Clear history</string>
+    <string name="result_hint">Translation appears here</string>
+    <string name="ocr_hint">OCR text (edit if needed)</string>
+    <string name="transcript_hint">Transcript</string>
+</resources>
